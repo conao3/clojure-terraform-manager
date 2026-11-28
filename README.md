@@ -1,6 +1,6 @@
-<p align="center"><img src="docs/assets/banner.png" alt="clojure-terraform-manager: A command-line tool that applies Terraform configurations in a declarative way" width="880"></p>
+<p align="center"><img src="docs/assets/banner.png" alt="clojure-terraform-manager: Planned Terraform configuration switcher in Clojure, not implemented yet" width="880"></p>
 
-<p align="center"><strong>A command-line tool that applies Terraform configurations in a declarative way</strong></p>
+<p align="center"><strong>Planned Terraform configuration switcher in Clojure, not implemented yet</strong></p>
 
 <p align="center"><a href="https://github.com/conao3/clojure-terraform-manager/stargazers"><img src="https://img.shields.io/github/stars/conao3/clojure-terraform-manager?style=flat" alt="GitHub stars"></a></p>
 
