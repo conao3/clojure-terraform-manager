@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/assets/banner.png" alt="clojure-terraform-manager: Planned Terraform configuration switcher in Clojure, not implemented yet" width="880"></p>
+<p align="center"><img src="docs/assets/banner.png" alt="terraform-manager: Planned Terraform configuration switcher in Clojure, not implemented yet" width="880"></p>
 
 <p align="center"><strong>Planned Terraform configuration switcher in Clojure, not implemented yet</strong></p>
 
@@ -6,7 +6,7 @@
 
 <p align="center"><a href="#installation">Installation</a> | <a href="#usage">Usage</a> | <a href="#license">License</a></p>
 
-<h1>clojure-terraform-manager</h1>
+<h1>terraform-manager</h1>
 
 A Terraform configuration manager written in Clojure, inspired by home-manager's declarative switch functionality.
 
