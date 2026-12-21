@@ -6,10 +6,6 @@
   org.slf4j/slf4j-simple {:mvn/version "2.0.20"}
 
   ;; graal
-  com.github.clj-easy/graal-config-slf4j-simple
-  {:git/url "https://github.com/conao3/graal-config"
-   :git/sha "9983117c292f5f29375a4009e9390a0ab6ddb7eb"
-   :deps/root "config/org.slf4j/slf4j-simple"}
   com.github.clj-easy/graal-build-time {:mvn/version "1.0.6"}}
 
  :aliases

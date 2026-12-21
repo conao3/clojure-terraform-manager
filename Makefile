@@ -31,6 +31,7 @@ native: target/terraform-manager
 target/terraform-manager: target/terraform-manager-standalone.jar
 	native-image -jar $< \
 	--features=clj_easy.graal_build_time.InitClojureClasses \
+	--initialize-at-build-time=org.slf4j \
 	--verbose \
 	--no-fallback \
 	--install-exit-handlers \
